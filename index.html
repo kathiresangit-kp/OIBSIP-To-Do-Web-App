@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>To-Do Web App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1> To-Do Web App</h1>
+
+<div class="container">
+  <div class="input-row">
+    <input type="text" id="taskInput" placeholder="Enter your task">
+    <input type="datetime-local" id="taskTime">
+    <button onclick="addTask()">Add Task</button>
+</div>
+    <h2>Pending Tasks</h2>
+    <ul id="pendingList"></ul>
+    <hr>
+
+    <h2>Completed Tasks</h2>
+    <ul id="completedList"></ul>
+    <hr>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
